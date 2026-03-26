@@ -1,0 +1,41 @@
+/* BASE */
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    /* colors */
+    --main-color: #0891B2;
+
+    
+    /* fonts */
+    --title-font: "Playfair Display", serif;
+    --body-font: "Roboto", sans-serif;
+
+
+    /* font-sizes */
+    /* Body Text - about me, card descriptions */
+    --fs-body: clamp(1rem, 0.975rem + 0.125vw, 1.125rem);
+
+    /* Small Text */
+    --fs-small: clamp(0.875rem, 0.85rem + 0.125vw, 1rem);
+
+    /* Card Titles  */
+    --fs-heading-sm: clamp(1.25rem, 1.2rem + 0.25vw, 1.5rem);
+
+    /* Section Titles - my work, contact me... */
+    --fs-heading-md: clamp(2rem, 1.8rem + 1vw, 3rem);
+
+    /* Display Title */
+    --fs-heading-lg: clamp(2.75rem, 2.2rem + 2.75vw, 5rem);
+}
+
+body {
+
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+/* BASE */
