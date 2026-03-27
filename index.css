@@ -14,26 +14,28 @@
 
     /* fonts */
     --title-font: "Playfair Display", serif;
-    --body-font: "Roboto", sans-serif;
 
 
     /* font-sizes */
     /* Small text (captions, meta info, card details) */
-  --fs-small: clamp(0.8rem, 0.78rem + 0.15vw, 0.9rem);
+    --fs-small: clamp(1.08rem, 0.78rem + 0.15vw, 1.6rem);
 
-  /* Card title / nav links */
-  --fs-medium: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
+    /* Card title / nav links */
+    --fs-medium: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
 
-  /* Section titles ("My Work", "Contact me") */
-  --fs-section-title: clamp(1.4rem, 1.2rem + 0.8vw, 2rem);
+    /* Section titles ("My Work", "Contact me") */
+    --fs-section-title: clamp(1.4rem, 1.2rem + 0.8vw, 2rem);
 
-  /* Main heading (hero / "About me") */
-  --fs-heading: clamp(1.8rem, 1.5rem + 1.2vw, 2.8rem);
+    /* Main heading (hero / "About me") */
+    --fs-heading: clamp(1.8rem, 1.5rem + 1.2vw, 2.8rem);
+
+    /* Social / action icons */
+    --icon-size: clamp(1.6rem, 1.3rem + 1vw, 2rem);
 }
 
 body {
 
-    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-family: "Roboto", sans-serif, system-ui, "Segoe UI", Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
 /* BASE */
 
@@ -44,8 +46,9 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 3rem;
 
-    padding: 1.2rem 1rem 2rem;
+    padding: 1.2rem 1.35rem 2rem;
 
     position: relative;
 }
@@ -78,18 +81,33 @@ div.about-me {
 
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 1.3rem;
 
     h1 {
 
         font-family: var(--title-font);
         font-size: var(--fs-heading);
     }
+
+    p {
+
+        font-size: var(--fs-small);
+        line-height: 1.6;
+    }
 }
 
 div.contact {
 
     display: flex;
+    gap: 1.6rem;
 
+    svg {
+
+        width: var(--icon-size);
+        height: var(--icon-size);
+        display: block;
+    }
 
 }
 /* HEADER */
