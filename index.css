@@ -41,7 +41,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 3.5rem;
+    gap: clamp(2rem, 4rem + 3vw, 8rem);
 
     font-family: "Roboto", sans-serif, system-ui, "Segoe UI", Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
@@ -205,15 +205,15 @@ article.card {
     display: flex;
     flex-direction: column;
 
-    -webkit-box-shadow: -5px 5px 11px -1px #000000; 
-    box-shadow: -5px 5px 11px -1px #000000;
-
     background-color: var(--card-clr);
 
     border-radius: 0.3rem;
     overflow: hidden;
 
     transition: transform 0.2s ease;
+
+    -webkit-box-shadow: -3px 5px 8px -3px #000000; 
+    box-shadow: -3px 5px 8px -3px #000000;
 }
 
 div.text-content {
@@ -243,26 +243,38 @@ img.card-image {
     width: 100%;
     height: 225px;
     object-fit: cover;
-
-    filter: grayscale(95%);
-    transition: filter 0.3s ease;
 }
 /* MAIN */
 
-/* MEDIA QUERIES MAIN - TABLET */
+/* MEDIA QUERIES HEADER - TABLET */
 @media(min-width: 600px) {
+
+    main {
+
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+    }
+}
+
+/* MEDIA QUERIES MAIN - DESKTOP */
+@media(min-width: 1024px) {
 
     article.card:hover {
 
         transform: scale(1.015);
     }
 
+    img.card-image {
+
+        filter: grayscale(95%);
+        transition: filter 0.3s ease;
+    }
     article.card:hover img.card-image {
 
         filter: grayscale(0%);
     }
 }
-/* MEDIA QUERIES MAIN - TABLET */
+/* MEDIA QUERIES MAIN - DESKTOP */
 
 
 /* FOOTER */
@@ -275,9 +287,14 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1.3rem;
+    gap: 2rem;
 
     padding: 2rem 1.35rem;
+
+    div.contact {
+
+        margin-top: 2.8rem;
+    }
 
     h2 {
 
@@ -293,16 +310,40 @@ footer {
     a {
 
         color: black;
-    }
-
-    img {
-
-        margin-top: 1.5rem;
-
-        width: 270px;
-        height: auto;
-
-        border-radius: 8px;
+        font-weight: 700;
     }
 }
+img.footer-img {
+
+    width: clamp(270px, 40vw, 400px);;
+    height: auto;
+
+    border-radius: 8px;
+}
+div.cta {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+div.footer-content {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 /* FOOTER */
+
+/* MEDIA QUERIES FOOTER - TABLET */
+@media(min-width: 600px) {
+
+    footer {
+
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 5rem;
+    }
+}
+/* MEDIA QUERIES FOOTER - TABLET */
