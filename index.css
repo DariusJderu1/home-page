@@ -37,6 +37,8 @@ body {
 
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 3.5rem;
 
     font-family: "Roboto", sans-serif, system-ui, "Segoe UI", Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
@@ -102,6 +104,7 @@ div.about-me {
 
 div.contact {
 
+    margin-top: 1.2rem;
     display: flex;
     gap: 1.6rem;
 
@@ -117,5 +120,40 @@ div.contact {
 
 
 /* MAIN */
+main {
 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.3rem;
+
+    padding-left: 1.35rem;
+    padding-right: 1.35rem;
+
+    h2 {
+
+        font-family: var(--title-font);
+        font-size: var(--fs-heading);
+    }
+
+    /* to delete/change */
+    svg {
+
+        width: var(--icon-size);
+        height: var(--icon-size);
+        display: block;
+    }
+}
+
+div.cards-container {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+img.card-image {
+
+    width: 250px;
+    height: auto;
+}
 /* MAIN */
