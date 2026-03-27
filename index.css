@@ -30,10 +30,13 @@
     --fs-heading: clamp(1.8rem, 1.5rem + 1.2vw, 2.8rem);
 
     /* Social / action icons */
-    --icon-size: clamp(1.6rem, 1.3rem + 1vw, 2rem);
+    --icon-size: clamp(1.9rem, 1.3rem + 1vw, 2rem);
 }
 
 body {
+
+    display: flex;
+    flex-direction: column;
 
     font-family: "Roboto", sans-serif, system-ui, "Segoe UI", Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
@@ -48,7 +51,7 @@ header {
     align-items: center;
     gap: 3rem;
 
-    padding: 1.2rem 1.35rem 2rem;
+    padding: 1.35rem 1.35rem 1.35rem;
 
     position: relative;
 }
@@ -111,3 +114,8 @@ div.contact {
 
 }
 /* HEADER */
+
+
+/* MAIN */
+
+/* MAIN */
