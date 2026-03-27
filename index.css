@@ -11,27 +11,24 @@
     /* colors */
     --main-color: #0891B2;
 
-    
+
     /* fonts */
     --title-font: "Playfair Display", serif;
     --body-font: "Roboto", sans-serif;
 
 
     /* font-sizes */
-    /* Body Text - about me, card descriptions */
-    --fs-body: clamp(1rem, 0.975rem + 0.125vw, 1.125rem);
+    /* Small text (captions, meta info, card details) */
+  --fs-small: clamp(0.8rem, 0.78rem + 0.15vw, 0.9rem);
 
-    /* Small Text */
-    --fs-small: clamp(0.875rem, 0.85rem + 0.125vw, 1rem);
+  /* Card title / nav links */
+  --fs-medium: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
 
-    /* Card Titles  */
-    --fs-heading-sm: clamp(1.25rem, 1.2rem + 0.25vw, 1.5rem);
+  /* Section titles ("My Work", "Contact me") */
+  --fs-section-title: clamp(1.4rem, 1.2rem + 0.8vw, 2rem);
 
-    /* Section Titles - my work, contact me... */
-    --fs-heading-md: clamp(2rem, 1.8rem + 1vw, 3rem);
-
-    /* Display Title */
-    --fs-heading-lg: clamp(2.75rem, 2.2rem + 2.75vw, 5rem);
+  /* Main heading (hero / "About me") */
+  --fs-heading: clamp(1.8rem, 1.5rem + 1.2vw, 2.8rem);
 }
 
 body {
@@ -39,3 +36,60 @@ body {
     font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
 /* BASE */
+
+
+/* HEADER */
+header {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1.2rem 1rem 2rem;
+
+    position: relative;
+}
+
+.header-shape {
+
+    position: absolute;
+    inset: 0 0 auto 0;
+    width: 100%;
+    height: clamp(400px, 55vw, 500px);
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.75)); 
+    z-index: -1;
+}
+.header-shape::before {
+
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--main-color);
+    clip-path: polygon(0 0, 100% 0, 100% 65%, 0 100%);
+}
+
+img.header-image {
+
+    width: 235px;
+    height: auto;
+}
+
+div.about-me {
+
+    display: flex;
+    flex-direction: column;
+
+    h1 {
+
+        font-family: var(--title-font);
+        font-size: var(--fs-heading);
+    }
+}
+
+div.contact {
+
+    display: flex;
+
+
+}
+/* HEADER */
